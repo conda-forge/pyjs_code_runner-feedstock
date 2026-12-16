@@ -1,5 +1,5 @@
 {% set name = "pyjs_code_runner" %}
-{% set version = "4.0.0" %}
+{% set version = "4.2.0" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/emscripten-forge/pyjs-code-runner/archive/{{ version }}.tar.gz
-  sha256: f7a4536ca7b76521ca6c134319990057aa15c07a38e81550f3c9204d3723663c
+  sha256: fffa918982ace78bc65492ef620d0e9188bbf8c74cdc8c2a6c783223d486bbc5
 
 build:
   number: 0
